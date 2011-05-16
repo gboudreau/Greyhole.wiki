@@ -4,3 +4,4 @@ Welcome to the Greyhole wiki!
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
 * [[What you need to know about the differences between WHS Drive Extender and Greyhole|MigrateFromWHS]]
 * [[How Greyhole Works|HowGreyholeWorks]]
+* [[Mounts Best Practice|MountsBestPractice]]
