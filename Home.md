@@ -3,3 +3,4 @@ Welcome to the Greyhole wiki!
 * [[Moving your Greyhole Landing Zones|MovingLandingZone]]
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
 * [[What you need to know about the differences between WHS Drive Extender and Greyhole|MigrateFromWHS]]
+* [[How Greyhole Works|HowGreyholeWorks]]
