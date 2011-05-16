@@ -1,0 +1,17 @@
+# Best practices for mounting partitions
+
+When mounting partitions to use as a Greyhole storage pool directory, you should always do so using the UUID of the partition, and never using the /dev/xyz
+
+Doing so will insure your partitions are always mounted correctly, and at the same place, even if you move the drives around (physically).
+
+Good /etc/fstab line:
+```
+UUID=957ad07b-90f9-4e69-835d-130bd2c456fb               /mount/drive1                       ext3    defaults        0 0
+```
+
+Bad /etc/fstab line:
+```
+/dev/sdb1               /mount/drive1                       ext3    defaults        0 0
+```
+
+Some more info about devices vs UUID in fstab: <http://linux.byexamples.com/archives/321/fstab-with-uuid/>
