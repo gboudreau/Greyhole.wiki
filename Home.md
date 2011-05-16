@@ -5,3 +5,4 @@ Welcome to the Greyhole wiki!
 * [[What you need to know about the differences between WHS Drive Extender and Greyhole|MigrateFromWHS]]
 * [[How Greyhole Works|HowGreyholeWorks]]
 * [[Best practices for mounting partitions|MountsBestPractice]]
+* [[About the Greyhole attic|AboutAttic]]
