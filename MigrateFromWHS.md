@@ -7,24 +7,26 @@ This document presents the differences between both technologies, and suggests a
 
 ## Comparison
 
-    ||  || Drive Extender || Greyhole ||
-    || Shared storage pooling || X || X ||
-|| File-based replication || X || X ||
-|| Arbitrary storage expansion || X || X ||
-|| Multi-disk redundancy || X || X ||
-|| Disks are readable individually || X || X ||
-|| User-selectable: unlimited number of redundant copies ||  || X ||
-|| User-selectable: disk(s) used for specific shares / folders ||  || X ||
-|| Automatic free space balancing across disks ||  || X ||
-|| User-managed Recycle Bin (Trash) ||  || X ||
-|| Open source, community based || || X ||
-|| Is / will be completely bug free || || ||
+<table>
+<tr><th></th><th>Drive Extender</th><th>Greyhole</th></tr>
+<tr><td>Shared storage pooling</td><td>X</td><td>X</td></tr>
+<tr><td>File-based replication</td><td>X</td><td>X</td></tr>
+<tr><td>Arbitrary storage expansion</td><td>X</td><td>X</td></tr>
+<tr><td>Multi-disk redundancy</td><td>X</td><td>X</td></tr>
+<tr><td>Disks are readable individually</td><td>X</td><td>X</td></tr>
+<tr><td>User-selectable: unlimited number of redundant copies</td><td>&nbsp;</td><td>X</td></tr>
+<tr><td>User-selectable: disk(s) used for specific shares / folders</td><td>&nbsp;</td><td>X</td></tr>
+<tr><td>Automatic free space balancing across disks</td><td>&nbsp;</td><td>X</td></tr>
+<tr><td>User-managed Recycle Bin (Trash)</td><td>&nbsp;</td><td>X</td></tr>
+<tr><td>Open source, community based</td><td>&nbsp;</td><td>X</td></tr>
+<tr><td>Is / will be completely bug free</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+</table>
 
 ## Migration Steps
 
 ### 1. Install Greyhole
 
-This guide assumes you have Greyhole installed. Either per the [http://greyhole.googlecode.com/svn/trunk/INSTALL INSTALL] instructions, or use a package that integrates Greyhole, like [http://www.amahi.org Amahi]. This last option is much easier than trying to install and configure Greyhole all by yourself, because it comes built in and it has a graphical user interface that makes configuration easier.
+This guide assumes you have Greyhole installed. Either per the [INSTALL](https://github.com/gboudreau/Greyhole/blob/master/INSTALL) & [USAGE](https://github.com/gboudreau/Greyhole/blob/master/USAGE) instructions, or use a package that integrates Greyhole, like [Amahi](http://www.amahi.org).
 
 ### 2. Obtain Spare Disk(s)
 If you don't have any spare hard disks, you'll need to remove at least one disk from your old WHS, to use as the starting point of your Greyhole pool. You can use the _Remove a Hard Drive Wizard_ in WHS to do that. See RemoveHardDriveWizard.
