@@ -1,6 +1,6 @@
 Welcome to the Greyhole wiki!
 
-* [[Instalation & Configuration|Installing]]
+* [[Installation & Configuration|Installing]]
 * [[Moving your Greyhole Landing Zones|MovingLandingZone]]
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
 * [[What you need to know about the differences between WHS Drive Extender and Greyhole|MigrateFromWHS]]
