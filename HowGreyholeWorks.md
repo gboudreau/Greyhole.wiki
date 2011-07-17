@@ -55,7 +55,7 @@ rsync /shares/Music/file1 /mnt/hdd1/gh/Music/file1
 rm /shares/Music/file1
 ln -s /mnt/hdd1/gh/Music/file1 /shares/Music/file1
 rsync /mnt/hdd1/gh/Music/file1 /mnt/hdd0/gh/Music/file1
-# Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_graveyard/Music/file1
+# Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file1
 ```
 * Client:
 ```
@@ -67,8 +67,8 @@ mv /mnt/hdd1/gh/Music/file1 /mnt/hdd1/gh/Music/file2
 rm /shares/Music/file2
 ln -s /mnt/hdd1/gh/Music/file2 /shares/Music/file2
 mv /mnt/hdd0/gh/Music/file1 /mnt/hdd0/gh/Music/file2
-rm /mnt/hdd[0-1]/gh/.gh_graveyard/Music/file1
-# Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_graveyard/Music/file2
+rm /mnt/hdd[0-1]/gh/.gh_metastore/Music/file1
+# Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
 ```
 * Client:
 ```
@@ -78,5 +78,5 @@ rm /mnt/Music/file2
 ```
 rm /mnt/hdd1/gh/Music/file2
 rm /mnt/hdd0/gh/Music/file2
-rm /mnt/hdd[0-1]/gh/.gh_graveyard/Music/file2
+rm /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
 ```

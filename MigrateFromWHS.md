@@ -71,7 +71,7 @@ Greyhole Statistics
 ===================
 
 Storage Pool
-                Total -  Used =  Free + Attic = Possible
+                Total -  Used =  Free + Trash = Possible
   /mnt/hdd0/gh: 1812G - 1708G =   86G +   98G =  183G
   /mnt/hdd2/gh:  688G -  662G =   18G +   66G =   84G
   /mnt/hdd3/gh:  917G -  881G =   27G +   55G =   82G
@@ -103,6 +103,6 @@ Videos       0       0       0
 ===========
 Total        44    + 0     + 0     = 44
 ```
-* You may need to [empty the Attic](http://greyhole.pommepause.com/doc/attic) (AKA Recycle Bin, or Trash).
+* You may need to [[empty the Trash|AboutTrash]] (AKA Recycle Bin).
 * To prepare a hard disk for removal, use the `greyhole --going=<path>` command. This is the equivalent of the _Remove a Hard Drive Wizard_ of WHS.
 * All the above commands, and some more, can be listed by simply issuing the `greyhole` command.
