@@ -5,7 +5,7 @@
 In Greyhole, the trash is used like the Recycle Bin on Windows, or the Trash on Mac.
 That means you'll need to manually empty it once in a while.
 
-To do so, use the _--empty-trash_ parameter of the _greyhole_ command.
+To do so, use the _--empty-trash_ parameter of the _greyhole_ command (or _--empty-trash_ in versions below 0.9.10).
 
 Another option, detailed below, is to create a _Greyhole Trash_ share. If such a share exists, Greyhole will show you your trash content on that share, which will allow you to see and manage your trash remotely, without having to use a command line.
 
