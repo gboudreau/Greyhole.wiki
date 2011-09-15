@@ -18,7 +18,8 @@ What's better than a good example to understand a system!
 * /mnt/hdd0: 1TB empty hard-drive
 * /mnt/hdd1: 2TB empty hard-drive
 
-smb.conf:
+**smb.conf:**
+
 ```
 [Music]
 	path = /shares/Music
@@ -31,7 +32,8 @@ smb.conf:
 	vfs objects = greyhole
 ```
 
-greyhole.conf:
+**greyhole.conf:**
+
 ```
 # Storage pool directories
 storage_pool_directory = /mnt/hdd0/gh, min_free: 50gb
@@ -42,14 +44,17 @@ num_copies[Backups] = 2
 num_copies[RecordedTV] = 1
 ```
 
-Example:
+### Example tasks:
 
-* Client:
+**Client:**
+
 ```
 mount_smb //server/Music /mnt/Music
 echo 1 > /mnt/Music/file1
 ```
-* Server (Greyhole daemon):
+
+**Server (Greyhole daemon):**
+
 ```
 rsync /shares/Music/file1 /mnt/hdd1/gh/Music/file1
 rm /shares/Music/file1
@@ -57,11 +62,15 @@ ln -s /mnt/hdd1/gh/Music/file1 /shares/Music/file1
 rsync /mnt/hdd1/gh/Music/file1 /mnt/hdd0/gh/Music/file1
 # Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file1
 ```
-* Client:
+
+**Client:**
+
 ```
 mv /mnt/Music/file1 /mnt/Music/file2
 ```
-* Server (Greyhole daemon):
+
+**Server (Greyhole daemon):**
+
 ```
 mv /mnt/hdd1/gh/Music/file1 /mnt/hdd1/gh/Music/file2
 rm /shares/Music/file2
@@ -70,11 +79,15 @@ mv /mnt/hdd0/gh/Music/file1 /mnt/hdd0/gh/Music/file2
 rm /mnt/hdd[0-1]/gh/.gh_metastore/Music/file1
 # Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
 ```
-* Client:
+
+**Client:**
+
 ```
 rm /mnt/Music/file2
 ```
-* Server (Greyhole daemon):
+
+**Server (Greyhole daemon):**
+
 ```
 rm /mnt/hdd1/gh/Music/file2
 rm /mnt/hdd0/gh/Music/file2
