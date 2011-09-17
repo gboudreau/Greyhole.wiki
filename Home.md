@@ -8,3 +8,4 @@ Welcome to the Greyhole wiki!
 * [[Best practices for mounting partitions|MountsBestPractice]]
 * [[About the Greyhole trash|AboutTrash]]
 * [[Greyhole Terms|Greyhole-Terms]]
+* [[Mount your Greyhole shares locally|MountSharesLocally]]
