@@ -17,3 +17,5 @@ Mounting your Samba shares locally is useful when you are using Greyhole, and wa
      domain=HOME
 
 5. Try mounting the shares using: `service mount_shares_locally start`
+
+You will find the mounted shares in `/mnt/samba/*`
