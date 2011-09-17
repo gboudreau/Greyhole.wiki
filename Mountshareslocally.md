@@ -11,8 +11,9 @@ Mounting your Samba shares locally is useful when you are using Greyhole, and wa
 3. Edit `/etc/init.d/mount_shares_locally`, and replace _your_username_ with the username you'd like to mount the shares.
 
 4. Create a `/home/your_username/.smb_credentials` file, with the following content:
-`username=your_username
-password=your_password
-domain=HOME`
+
+     username=your_username<br/>
+     password=your_password<br/>
+     domain=HOME
 
 5. Try mounting the shares using: `service mount_shares_locally start`
