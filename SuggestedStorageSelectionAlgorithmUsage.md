@@ -23,7 +23,7 @@ If those two drives are full (free space is lower than _min_free_), then another
 
 * On a share with _num_copies=4_, the first file copy will go on hdd0/hdd2, the second on hdd1, the third on hdd3, and the fourth on remote1.
 
-* On a share with _num_copies=5_, the first file copy will go on hdd0/hdd2, the second on hdd1, the third on hdd3, the fourth on remote1, and the firth on hdd1/hdd0 (depending on which was used for the first copy).
+* On a share with _num_copies=5_, the first file copy will go on hdd0/hdd2, the second on hdd1, the third on hdd3, the fourth on remote1, and the firth on hdd2/hdd0 (depending on which was used for the first copy).
 
 ## Categories
 
