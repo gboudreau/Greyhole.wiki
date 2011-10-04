@@ -15,7 +15,7 @@ dir_selection_algorithm = forced (1xOK, 1xNEW, 1xBROKEN, 1xREMOTE) most_availabl
 ```
 
 * On a share with _num_copies=1_, the file copy will go on either hdd0 or hdd2, whichever has the most available space.<br/>
-If those two drives are full (free space is lower than _min_free_), then another drive with available space will be picked from hdd1, hdd3 or remote1 (in that order). If all drives are below _min_free_, then either hdd0 or hdd2 will be used, if they have enough free space (free space > file size).
+If those two drives are full (free space < _min_free_), then another drive with available space will be picked from hdd1, hdd3 or remote1 (in that order). If all drives are below _min_free_, then either hdd0 or hdd2 will be used, if they have enough free space (free space > file size).
 
 * On a share with _num_copies=2_, the first file copy will go on the drive selected with the above algorithm (normally hdd0 or hdd2), and the second copy will go on hdd1 (again, only if it's not full).
 
