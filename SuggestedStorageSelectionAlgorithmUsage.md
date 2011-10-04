@@ -24,3 +24,15 @@ If those two drives are full (free space is lower than _min_free_), then another
 * On a share with _num_copies=4_, the first file copy will go on hdd0/hdd2, the second on hdd1, the third on hdd3, and the fourth on remote1.
 
 * On a share with _num_copies=5_, the first file copy will go on hdd0/hdd2, the second on hdd1, the third on hdd3, the fourth on remote1, and the firth on hdd1/hdd0 (depending on which was used for the first copy).
+
+## Categories
+
+* _OK_: Drives that you have been using for a while (with or without Greyhole). Those drives should normally perform as expected, and stay healthy a long time.<br/>
+Those drives will be used first when adding files into your storage pool.
+
+* _NEW_: Drives that you just added into your storage pool.<br/>
+Hard drives often fail early in their life, making new drives somewhat more dangerous to use for your important files.<br/>
+Those drives will be used for extra file copies only, unless all OK drives are full.
+
+* _BROKEN_: Drives that are still somewhat functional, but that showed signs of deterioration. Maybe they start having bad sectors, or disappear-reappear for no reason, or... When this happens, you should unmount the drive, and check it (with e2fsck -cfp, or similar) before re-mounting it.<br/>
+Those drives will only be used for extra file copies when other copies exists in OK and NEW drives, or when those are all full.
