@@ -36,3 +36,6 @@ Those drives will be used for extra file copies only, unless all OK drives are f
 
 * _BROKEN_: Drives that are still somewhat functional, but that showed signs of deterioration. Maybe they start having bad sectors, or disappear-reappear for no reason, or... When this happens, you should unmount the drive, and check it (with e2fsck -cfp, or similar) before re-mounting it.<br/>
 Those drives will only be used for extra file copies when other copies exists in OK and NEW drives, or when those are all full.
+
+* _REMOTE_: Drives that are remote mounts. (An Airport-attached USB drive mounted locally using afpfs-ng for example.)<br/>
+Those drives will be used last for extra file copies. You probably want only file on shares with _num_copies=max_ to go there.
