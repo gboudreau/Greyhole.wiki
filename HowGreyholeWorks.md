@@ -46,50 +46,43 @@ num_copies[RecordedTV] = 1
 
 ### Example tasks:
 
-**Client:**
-
+**When a remote computer (client)** create a file named file1 on the Backups share, for example:
 ```
-mount_smb //server/Music /mnt/Music
-echo 1 > /mnt/Music/file1
-```
-
-**Server (Greyhole daemon):**
-
-```
-rsync /shares/Music/file1 /mnt/hdd1/gh/Music/file1
-rm /shares/Music/file1
-ln -s /mnt/hdd1/gh/Music/file1 /shares/Music/file1
-rsync /mnt/hdd1/gh/Music/file1 /mnt/hdd0/gh/Music/file1
-# Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file1
+mount_smb //server/Backups /mnt/Backups
+echo 1 > /mnt/Backups/file1
 ```
 
-**Client:**
+**Then the server running Greyhole will do this:**
 
+1. (Samba) writes the file into /shares/Backups/file1 (as defined in smb.conf)
+1. (Samba VFS module) writes a log file in /var/spool/greyhole/; the file name will be a serie of numbers
+1. (Greyhole daemon) reads the /var/spool/greyhole/ directories, and import each file it finds into it's MySQL database (tasks table); it will then remove the files it has processed from /var/spool/greyhole/
+1. (Greyhole daemon) read the tasks MySQL table, and _executes_ each task in order.
+For the above Music/file1 example, that would mean:
 ```
-mv /mnt/Music/file1 /mnt/Music/file2
+cp /shares/Backups/file1 /mnt/hdd1/gh/Backups/file1
+rm /shares/Backups/file1
+ln -s /mnt/hdd1/gh/Backups/file1 /shares/Backups/file1
+cp /mnt/hdd1/gh/Backups/file1 /mnt/hdd0/gh/Backups/file1
+```
+1. (Greyhole daemon) writes metadata in /mnt/hdd[0-1]/gh/.gh_metastore/Backups/file1
+
+Here's more examples of how the Greyhole daemon would _execute_ rename or delete tasks:
+
+**Client:** `mv /mnt/Backups/file1 /mnt/Backups/file2`
+
+**Server:**
+```
+mv /mnt/hdd1/gh/Backups/file1 /mnt/hdd1/gh/Backups/file2
+mv /mnt/hdd0/gh/Backups/file1 /mnt/hdd0/gh/Backups/file2
+# Update metadata in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
 ```
 
-**Server (Greyhole daemon):**
+**Client:** `rm /mnt/Backups/file2`
 
+**Server:**
 ```
-mv /mnt/hdd1/gh/Music/file1 /mnt/hdd1/gh/Music/file2
-rm /shares/Music/file2
-ln -s /mnt/hdd1/gh/Music/file2 /shares/Music/file2
-mv /mnt/hdd0/gh/Music/file1 /mnt/hdd0/gh/Music/file2
-rm /mnt/hdd[0-1]/gh/.gh_metastore/Music/file1
-# Writes metadata about the above in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
-```
-
-**Client:**
-
-```
-rm /mnt/Music/file2
-```
-
-**Server (Greyhole daemon):**
-
-```
-rm /mnt/hdd1/gh/Music/file2
-rm /mnt/hdd0/gh/Music/file2
-rm /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
+rm /mnt/hdd1/gh/Backups/file2
+rm /mnt/hdd0/gh/Backups/file2
+rm /mnt/hdd[0-1]/gh/.gh_metastore/Backups/file2
 ```
