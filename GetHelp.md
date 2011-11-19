@@ -18,4 +18,4 @@ If you don't have root access, use sudo, like this:
 curl -s http://www.greyhole.net/support/system_info.sh | sudo sh
 ```
 
-On systems with a big storage pool, this command might take a while to complete, mainly because it executes `greyhole --stats`.
+On systems with a big storage pool, this command might take a while to complete, mainly because it executes `greyhole --stats`
