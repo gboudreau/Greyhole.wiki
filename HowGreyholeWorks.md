@@ -21,8 +21,8 @@ What's better than a good example to understand a system!
 **smb.conf:**
 
 ```
-[Music]
-	path = /shares/Music
+[Backups]
+	path = /shares/Backups
 	dfree command = /usr/bin/greyhole-dfree
 	vfs objects = greyhole
 
