@@ -58,7 +58,7 @@ echo 1 > /mnt/Backups/file1
 1. (Samba VFS module) writes a log file in /var/spool/greyhole/; the file name will be a serie of numbers
 1. (Greyhole daemon) reads the /var/spool/greyhole/ directories, and import each file it finds into it's MySQL database (tasks table); it will then remove the files it has processed from /var/spool/greyhole/
 1. (Greyhole daemon) read the tasks MySQL table, and _executes_ each task in order.
-For the above Music/file1 example, that would mean:
+For the above Backups/file1 example, that would mean:
 ```
 cp /shares/Backups/file1 /mnt/hdd1/gh/Backups/file1
 rm /shares/Backups/file1
@@ -75,7 +75,7 @@ Here's more examples of how the Greyhole daemon would _execute_ rename or delete
 ```
 mv /mnt/hdd1/gh/Backups/file1 /mnt/hdd1/gh/Backups/file2
 mv /mnt/hdd0/gh/Backups/file1 /mnt/hdd0/gh/Backups/file2
-# Update metadata in /mnt/hdd[0-1]/gh/.gh_metastore/Music/file2
+# Update metadata in /mnt/hdd[0-1]/gh/.gh_metastore/Backups/file2
 ```
 
 **Client:** `rm /mnt/Backups/file2`
