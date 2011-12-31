@@ -12,7 +12,7 @@ Mostly, that would be useful when re-installing your OS, or moving your data dri
 ## Procedure
 1. Mount your data drives. If you can re-mount them at the locations they were mounted before, you'll save time later, but this isn't mandatory.
 
-1. Install Greyhole.
+1. [[Install Greyhole|Installing]].
 
 1. Either copy your greyhole.conf from your old install, or re-configure greyhole.conf to fit your setup.
 In particular, you'll want to configure the _storage_pool_drive_ and _num_copies_ options to match your old setup.
@@ -20,3 +20,9 @@ In particular, you'll want to configure the _storage_pool_drive_ and _num_copies
 1. Either copy your smb.conf from your old install, or re-configure smb.conf to fit your setup.
 In particular, you'll want to re-create all your Greyhole shares, and include the _vfs objects_ and _dfree command_ lines for them.
 Be careful to re-use the exact names you used before (case-sensitive). If you're unsure about your old share names, you can look in the folders you configured in greyhole.conf _storage_pool_drive_.
+If you can move the shared folders from your old system (the folders defined as the shares _path_ in smb.conf), you'll save a lot of time during fsck, since all the symlinks will be there already.
+
+1. Restart Samba & Greyhole.
+
+1. Launch a Greyhole fsck: `greyhole --fsck`
+This will take care of re-creating symlinks if needed, and making sure all file copies are where they should be.
