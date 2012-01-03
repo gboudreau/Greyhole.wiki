@@ -5,6 +5,7 @@ Welcome to the Greyhole wiki!
 * [[Get Help|GetHelp]]
 * [[Suggested Storage Selection Algorithm Usage|SuggestedStorageSelectionAlgorithmUsage]]
 * [[Best practices for mounting partitions|MountsBestPractice]]
+* [[About the Greyhole Landing Zones|AboutLZ]]
 * [[About the Greyhole trash|AboutTrash]]
 * [[Greyhole Terms|Greyhole-Terms]]
 * [[Mount your Greyhole shares locally|MountSharesLocally]]
