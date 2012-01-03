@@ -13,3 +13,4 @@ Welcome to the Greyhole wiki!
 * [[Moving your Greyhole Landing Zones|MovingLandingZone]]
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
 * [[How to re-use Greyhole data drives on a different OS|ReuseStoragePool]]
+* [[How to create symlinks on Greyhole shares|CreateSymlinks]]
