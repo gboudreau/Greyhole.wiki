@@ -16,4 +16,4 @@ Users who don't use Amahi should note that including the root of their drives in
 
 ## Example
 
-If you have two drives, mounted as /mnt/drive1 and /mnt/drive2, you might want to include /mnt/drive1/gh and /mnt/drive2/gh in your storage pool, and then use /mnt/drive1/shares/ShareName as your shares Landing Zone. You can also spread the LZ on your different drives, so using /mnt/drive2/shares/ShareName2 as the LZ for other shares is not a problem.
+If you have two drives, mounted as /mnt/hdd0 and /mnt/hdd1, you might want to include /mnt/hdd0/gh and /mnt/hdd1/gh in your storage pool, and then use /mnt/hdd0/shares/ShareName as your shares Landing Zone. You can also spread the LZ on your different drives, so using /mnt/hdd1/shares/ShareName2 as the LZ for other shares is not a problem.
