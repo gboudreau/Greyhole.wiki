@@ -2,7 +2,7 @@
 
 ## Basics
 * The user defines it's storage pool by listing all the paths of the different disks he wants to use.
-* When files are added on Greyhole shares, the Greyhole daemon moves those files into 1+ of the paths defined as the storage pool. It then replaces the original file (on the share) by a symbolic link pointing to one of the copy created in the pool.
+* When files are added on Greyhole shares' [[Landing Zones|AboutLZ]], the Greyhole daemon moves those files into 1+ of the paths defined as the storage pool. It then replaces the original file (on the share) by a symbolic link pointing to one of the copy created in the pool.
 * Samba is configured to use opaque symbolic links, i.e. what are in fact symbolic links in the shares appear as normal files to clients.
 
 ## In Details
