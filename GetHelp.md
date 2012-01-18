@@ -1,7 +1,8 @@
 ## Support channels
 
-* [Live Chat](http://www.greyhole.net/chat/) #greyhole on FreeNode
+* [IRC (live chat) logs](http://www.greyhole.net/irc/) that you can search to read about other users who might have had the same issue you're having
 * [Forum](http://getsatisfaction.com/greyhole) on GetSatisfaction
+* [Live Chat](http://www.greyhole.net/chat/) #greyhole on FreeNode
 * [Twitter](http://twitter.com/greyholeapp) (quick questions only!)
 
 ## Gather system information
