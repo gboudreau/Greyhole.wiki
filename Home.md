@@ -14,3 +14,4 @@ Welcome to the Greyhole wiki!
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
 * [[How to re-use Greyhole data drives on a different OS|ReuseStoragePool]]
 * [[How to create symlinks on Greyhole shares|CreateSymlinks]]
+* [[Issues with UTF-8 / accentuated characters?|UTF8IntlSupport]]
