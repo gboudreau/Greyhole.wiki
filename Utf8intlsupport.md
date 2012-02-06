@@ -1,6 +1,5 @@
 # Issues with UTF-8 / accentuated characters?
 
-Try those:
 * Add the following lines in the [global] section of your smb.conf:
 ```
 unix charset = UTF-8
