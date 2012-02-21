@@ -2,8 +2,7 @@
 
 Mounting your Samba shares locally is useful when you are using Greyhole, and want to write or in any way work with those files locally. Greyhole data should only be accessed through shares, so mounting those shares locally is an easy way to work with Greyhole data safely.
 
-1. Install the following SysV init script in /etc/init.d/mount_shares_locally
-  (for [Ubuntu/Debian](https://raw.github.com/gist/1099419/mount_shares_locally), or [Fedora/CentOS](https://raw.github.com/gist/1876068/mount_shares_locally))
+1. Install the following SysV init script in /etc/init.d/mount_shares_locally: for [Ubuntu/Debian](https://raw.github.com/gist/1099419/mount_shares_locally), or [Fedora/CentOS](https://raw.github.com/gist/1876068/mount_shares_locally)
 
 This script needs `/sbin/mount.cifs`, so make sure to install cifs-utils or similar, as needed.
 
