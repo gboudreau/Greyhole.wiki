@@ -7,3 +7,5 @@ Example greyhole.conf:
 
 Create a .greyhole_uses_this file:
 `touch /mnt/airport/gh/.greyhole_uses_this`
+
+You'll want to make sure you mount remote storage pool drives before you start Greyhole, or it will complain about missing drives, and start a check_pool each time you reboot.
