@@ -1,18 +1,30 @@
-Welcome to the Greyhole wiki!
+Welcome to the Greyhole documentation wiki!
 
-* [[Installation & Configuration|Installing]]
+## General Information
+Good to read before you install Greyhole.
+
 * [[How Greyhole Works|HowGreyholeWorks]]
-* [[Get Help|GetHelp]]
-* [[Suggested Storage Selection Algorithm Usage|SuggestedStorageSelectionAlgorithmUsage]]
-* [[Best practices for mounting partitions|MountsBestPractice]]
-* [[How to include remote drives in your storage pool|RemoteStoragePoolDrives]]
+* [[Greyhole Terminology|Greyhole-Terms]]
 * [[About the Greyhole Landing Zones|AboutLZ]]
 * [[About the Greyhole trash|AboutTrash]]
-* [[Greyhole Terms|Greyhole-Terms]]
-* [[Mount your Greyhole shares locally|MountSharesLocally]]
+* [[Suggested Storage Selection Algorithm Usage|SuggestedStorageSelectionAlgorithmUsage]]
 * [[What you need to know about the differences between WHS Drive Extender and Greyhole|MigrateFromWHS]]
-* [[Moving your Greyhole Landing Zones|MovingLandingZone]]
-* [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
-* [[How to re-use Greyhole data drives on a different OS|ReuseStoragePool]]
+
+## How-Tos
+Learn how to install & work with Greyhole.
+
+* [[How to install & configure Greyhole|Installing]]
+* [[How to mount your Greyhole storage pool drives - Best Practice|MountsBestPractice]]
+* [[How to re-use Greyhole storage pool drives on a different OS - Greyhole migration|ReuseStoragePool]]
+* [[How to re-use non-Greyhole data drives as Greyhole storage pool drives - NAS migration|ReuseDataDrives]]
+* [[How to include remote drives in your storage pool|RemoteStoragePoolDrives]]
+* [[How to mount your Greyhole shares locally|MountSharesLocally]]
 * [[How to create symlinks on Greyhole shares|CreateSymlinks]]
+* [[How to move your Greyhole Landing Zones|MovingLandingZone]]
+* [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
+
+## Get help or resolve a problem
+Support resources
+
+* [[Various help & support resources|GetHelp]]
 * [[Issues with UTF-8 / accentuated characters?|UTF8IntlSupport]]
