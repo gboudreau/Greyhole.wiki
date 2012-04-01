@@ -8,17 +8,5 @@ Just doing that, Greyhole will simply stop touching those files. It will **not**
 If you ever want to remove files from the pool, here's what you can do.
 
 ## Details
-You'll want to move the files manually, from the storage pool directories, into your shared directory.
-
-The example below would be to move the files out of the storage pool directories (/var/hda/drives/`*`/gh/) and into the movies share (/var/hda/files/movies/):
-
-```
-find /var/hda/files/movies/ -type l -delete
-cp -r /var/hda/drives/*/gh/Movies/* /var/hda/files/movies/
-```
-
-Once you're done, make sure all your files are correct in /var/hda/files/movies/, before deleting /var/hda/drives/`*`/gh/Movies/ :
-
-```
-rm -rf /var/hda/drives/*/gh/Movies/
-```
+Starting from Greyhole 0.9.21, there is now a --remove-share command line options available that will do just what you need:
+`sudo greyhole --remove-share Movies`
