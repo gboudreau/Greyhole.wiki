@@ -15,6 +15,12 @@ Bad /etc/fstab line:
 
 Some more info about devices vs UUID in fstab: <http://linux.byexamples.com/archives/321/fstab-with-uuid/>
 
+## /media/ mounts
+
+Including any drive mounted as /media/Something in your storage pool is usually a bad idea.
+
+Those mounts are created by the gnome-automounter, which requires you to be logged in into X (Gnome) to become available. This will create issues with Greyhole, which expects drives to always be available, and will take action when some of them are missing.
+
 ## Recommended mount options (for ext3/ext4)
 
 The following mount options are recommended: `noatime,data=writeback,nofail`
