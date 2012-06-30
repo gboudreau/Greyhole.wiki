@@ -1,17 +1,17 @@
 # Suggested Storage Selection Algorithm Usage
 
-Here's a suggested configuration for _dir_selection_algorithm_.
+Here's a suggested configuration for _drive_selection_algorithm_.
 
-This will categorize all your storage pool directories into four categories, and will sequentially use the drives with the most available space in each category when creating file copies.
+This will categorize all your storage pool drives into four categories, and will sequentially use the drives with the most available space in each category when creating file copies.
 
 Example configuration:
 ```
-dir_selection_groups = OK: /mnt/hdd0/gh, /mnt/hdd2/gh
+drive_selection_groups = OK: /mnt/hdd0/gh, /mnt/hdd2/gh
                        NEW: /mnt/hdd1/gh
                        BROKEN: /mnt/hdd3/gh
                        REMOTE: /mnt/remote1/gh
 
-dir_selection_algorithm = forced (1xOK, 1xNEW, 1xBROKEN, 1xREMOTE) most_available_space
+drive_selection_algorithm = forced (1xOK, 1xNEW, 1xBROKEN, 1xREMOTE) most_available_space
 ```
 
 * On a share with _num_copies=1_, the file copy will go on either hdd0 or hdd2, whichever has the most available space.<br/>
