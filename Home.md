@@ -18,7 +18,7 @@ Learn how to install & work with Greyhole.
 * [[How to re-use Greyhole storage pool drives on a different OS - Greyhole migration|ReuseStoragePool]]
 * [[How to re-use non-Greyhole data drives as Greyhole storage pool drives - NAS migration|ReuseDataDrives]]
 * [[How to include remote drives in your storage pool|RemoteStoragePoolDrives]]
-* [[How to mount your Greyhole shares locally|MountSharesLocally]]
+* [[How to use Greyhole shares from the local server (mount shares locally)|MountSharesLocally]]
 * [[How to create symlinks on Greyhole shares|CreateSymlinks]]
 * [[How to move your Greyhole Landing Zones|MovingLandingZone]]
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
