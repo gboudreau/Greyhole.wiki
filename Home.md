@@ -13,10 +13,14 @@ Good to read before you install Greyhole.
 ## How-Tos
 Learn how to install & work with Greyhole.
 
+### Install & Update
 * [[How to install & configure Greyhole|Installing]]
 * [[How to mount your Greyhole storage pool drives - Best Practice|MountsBestPractice]]
 * [[How to re-use Greyhole storage pool drives on a different OS - Greyhole migration|ReuseStoragePool]]
 * [[How to re-use non-Greyhole data drives as Greyhole storage pool drives - NAS migration|ReuseDataDrives]]
+
+### Working with Greyhole
+* [[How to remove a drive your storage pool|RemoveStoragePoolDrive]]
 * [[How to include remote drives in your storage pool|RemoteStoragePoolDrives]]
 * [[How to use Greyhole shares from the local server (mount shares locally)|MountSharesLocally]]
 * [[How to create symlinks on Greyhole shares|CreateSymlinks]]
