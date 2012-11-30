@@ -1,4 +1,3 @@
-# How to visualize used disk space in your storage pool
 
 ## Requirements
 You will need Apache and PHP installed on your Greyhole server to use this script.
