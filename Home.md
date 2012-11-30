@@ -26,6 +26,7 @@ Learn how to install & work with Greyhole.
 * [[How to create symlinks on Greyhole shares|CreateSymlinks]]
 * [[How to move your Greyhole Landing Zones|MovingLandingZone]]
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
+* [[How to visualize used disk space||GH-DU]]
 
 ## Get help or resolve a problem
 Support resources
