@@ -1,5 +1,5 @@
 ## Requirements
-You will need Apache and PHP installed on your Greyhole server to use this script. )Or not, if you have PHP 5.4 or later. See below.)
+You will need Apache and PHP installed on your Greyhole server to use this script. (Or not, if you have PHP 5.4 or later. See below.)
 
 ## Install
 1. Download gh-du.php from https://gist.github.com/4173898
