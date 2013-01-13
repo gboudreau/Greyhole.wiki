@@ -7,7 +7,7 @@ With PHP 5.4+, you need nothing.
 1.  
     - **0.9.29 or later**: No need to install anything. The disk-usage script is now included in all packages.
     - **0.9.28 or earlier**: `mkdir -p /usr/share/greyhole/web-app/ && curl -o /usr/share/greyhole/web-app/index.php http://bit.ly/ghduphp`
-1. Make it available through HTTP. For example, you could edit your Apache config to alias /usr/share/greyhole/web-app/index.php.<br>
+1. Make it available through HTTP. For example, you could edit your Apache config to alias `/usr/share/greyhole/web-app/` to the `gh-du` virtual folder..<br>
 If you're using PHP 5.4+, you don't even need a web server. Just start the PHP built-in server, and specify the path to the index.php script: `php -S 0.0.0.0:8012 /usr/share/greyhole/web-app/index.php`
 <hr>
 
