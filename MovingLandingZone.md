@@ -33,7 +33,7 @@ Let's say your current landing zone is at `/var/lz` and you would like to move i
 * Stop Samba and Greyhole (If you're using Amahi, you'll want to turn off the Watchdog options for these services in the Setup > Advanced > Servers page, and then stop the services.)
 * `mkdir /mnt/mylzdrive/lz/` - Create you new folder to acts as your landing zone.
 * `cp -rp /var/lz/* /mnt/mylzdrive/lz/` - Copy the contents in your current landing zone to the new destination (preserving ownership and permissions).
-* `rm -rf /var/lz` - Remove the old landing zone. This will only remove the symlinks and files in the actual folder. It will not delete any thing in your storage pool. Files not moved to storage pool yet has been copied to new lz location above and will be handled when you restart the samba and greyhole services.
+* `rm -rf /var/lz` - Remove the old landing zone. This will only remove the symlinks and files in the actual folder. It will not delete anything in your storage pool. Files not moved to storage pool yet has been copied to new lz location above and will be handled when you restart the samba and greyhole services.
 * `cd /var`
 * `ln -s /mylzdrive/lz lz` - create the symlink to your new landing zone
 * Restart Samba and Greyhole services.
