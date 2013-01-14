@@ -24,3 +24,18 @@ Users who don't use Amahi should note that including the root of their drives in
 * Restart the Greyhole service. (If you're using Amahi, you'll want to turn back on the Watchdog option in the Setup > Advanced > Servers page, and then start the service.)
 * Restart the Samba service. (If you're using Amahi, you'll want to turn back on the Watchdog option in the Setup > Advanced > Servers page, and then start the service.)
 * For good measure, you should run `greyhole --fsck`. While it shouldn't be required if you correctly moved the content of the old LZ into the new LZ, it won't hurt to check!
+
+## Alternative
+You can also replace your current landing zone folder with a symlink to the new destination you would like to use. Then you don't have to update any configurations at all.
+
+Let's say your current landing zone is at `/var/lz` and you would like to move it to another drive with more space mounted on `/mnt/mylzdrive`. You could then simply
+
+* Stop Samba and Greyhole (If you're using Amahi, you'll want to turn off the Watchdog options for these services in the Setup > Advanced > Servers page, and then stop the services.)
+* `mkdir /mnt/mylzdrive/lz/` - Create you new folder to acts as your landing zone.
+* `cp -rp /var/lz/* /mnt/mylzdrive/lz/` - Copy the contents in your current landing zone to the new destination (preserving ownership and permissions).
+* `rm -rf /var/lz` - Remove the old landing zone. This will only remove the symlinks and files in the actual folder. It will not delete any thing in your storage pool. Files not moved to storage pool yet has been copied to new lz location above and will be handled when you restart the samba and greyhole services.
+* `cd /var`
+* `ln -s /mylzdrive/lz lz` - create the symlink to your new landing zone
+* Restart Samba and Greyhole services.
+
+Greyhole will now be able to use the same old configs you had before but the files stored in the landing zone will be placed in `/mnt/mylzdrive/lz` instead. Using this way you can easily move your landing zone around without having to change the configs all the time.
