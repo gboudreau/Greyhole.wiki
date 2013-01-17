@@ -18,6 +18,7 @@ Learn how to install & work with Greyhole.
 * [[How to mount your Greyhole storage pool drives - Best Practice|MountsBestPractice]]
 * [[How to re-use Greyhole storage pool drives on a different OS - Greyhole migration|ReuseStoragePool]]
 * [[How to re-use non-Greyhole data drives as Greyhole storage pool drives - NAS migration|ReuseDataDrives]]
+* [[How to convert a drive to ZFS|ZFSDriveConversion]]
 
 ### Working with Greyhole
 * [[How to remove a drive your storage pool|RemoveStoragePoolDrive]]
