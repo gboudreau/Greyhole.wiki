@@ -5,7 +5,7 @@ Mounting your Samba shares locally is useful when you are using Greyhole, and wa
 1. Install the following SysV init script in /etc/init.d/mount_shares_locally: for [Ubuntu/Debian](https://raw.github.com/gist/1099419/mount_shares_locally), or [Fedora/CentOS](https://raw.github.com/gist/1876068/mount_shares_locally).<br/>
 This script needs `/sbin/mount.cifs`, so make sure to install cifs-utils or similar, as needed.
 
-2. `chmod +x /etc/init.d/mount_shares_locally; update-rc.d mount_shares_locally defaults; chkconfig --add mount_shares_locally`
+2. `chmod +x /etc/init.d/mount_shares_locally; update-rc.d mount_shares_locally defaults; if [ -f /sbin/chkconfig ]; then chkconfig --add mount_shares_locally; fi`
 
 3. Edit `/etc/init.d/mount_shares_locally`, and replace _your_username_ with the user you'd like to mount the shares.
 
