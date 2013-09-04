@@ -2,7 +2,7 @@
 
 * Make sure you are running the [[latest version of Greyhole|http://www.greyhole.net/download/]]
 
-* Add the following lines in the [global] section of your smb.conf:
+* Add the following lines in the [global] section of your smb.conf, or change their values, if they already there:
 ```
 unix charset = UTF-8
 display charset = UTF-8
