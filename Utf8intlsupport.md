@@ -6,6 +6,7 @@
 ```
 unix charset = UTF-8
 display charset = UTF-8
+dos charset = CP850
 ```
 * Add the following in your php.ini:
 ```
