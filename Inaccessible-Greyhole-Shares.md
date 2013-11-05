@@ -28,3 +28,19 @@ Example:
     Version 3.6.9-151.el6_4.1
 
 The above indicates I run Samba 3.6, so my symlink needs to point to the greyhole-samba36.so file.
+
+Apart from a broken symlink, another possible cause for this problem is that you would have AppArmor running, and preventing Samba from correctly loading the Greyhole VFS module.
+
+Here's how you can fix issues with AppArmor, in decreasing order of specificity:
+
+1. Add something to the AppArmor profile for Samba (_/etc/apparmor.d/usr.sbin.smbd_) to allow access. Something like `/usr/lib*/greyhole/*.so mr,` Then reload the profile with `cat /etc/apparmor.d/usr.sbin.smbd | sudo apparmor_parser -r`
+
+1. Add an alias to the AppArmor config to make the directories considered equivalent. These are stored in _/etc/apparmor.d/tunables/alias_. Add a line something like `alias /usr/lib/samba/vfs/ -> /usr/lib64/greyhole/,`
+
+1. Set the AppArmor profile for Samba to complain mode (instead of enforce mode): `sudo aa-complain /etc/apparmor.d/usr.sbin.smbd`
+
+1. Disable the profile entirely: `sudo ln -s /etc/apparmor.d/usr.sbin.smbd /etc/apparmor.d/disable/ ; sudo apparmor_parser -R /etc/apparmor.d/usr.sbin.smbd`
+
+1. Disable AppArmor completely: `sudo service apparmor stop ; sudo update-rc.d -f apparmor remove`
+
+After you've done whichever of these, restart the services smbd, nmbd, and apparmor (assuming you didn't disable it), in that order.
