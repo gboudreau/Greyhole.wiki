@@ -15,9 +15,9 @@ This script needs `/sbin/mount.cifs`, so make sure to install `cifs-utils` or si
 
 2. Make the init script executable, and install it:
 ```
-chmod +x /etc/init.d/mount_shares_locally
-update-rc.d mount_shares_locally defaults
-if [ -f /sbin/chkconfig ]; then chkconfig --add mount_shares_locally; fi
+sudo chmod +x /etc/init.d/mount_shares_locally
+sudo update-rc.d mount_shares_locally defaults
+if [ -f /sbin/chkconfig ]; then sudo chkconfig --add mount_shares_locally; fi
 ```
 
 3. Edit `/etc/init.d/mount_shares_locally`, and replace _your_username_ with the user you'd like to mount the shares.
@@ -28,6 +28,6 @@ if [ -f /sbin/chkconfig ]; then chkconfig --add mount_shares_locally; fi
      password=your_password<br/>
      domain=HOME
 
-5. Try mounting the shares using: `/etc/init.d/mount_shares_locally start`
+5. Try mounting the shares using: `sudo /etc/init.d/mount_shares_locally start`
 
 You will find the mounted shares in `/mnt/samba/*`
