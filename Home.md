@@ -7,7 +7,6 @@ Good to read before you install Greyhole.
 * [[Greyhole Terminology|Greyhole-Terms]]
 * [[About the Greyhole Landing Zones|AboutLZ]]
 * [[About the Greyhole trash|AboutTrash]]
-* [[Suggested Storage Selection Algorithm Usage|SuggestedStorageSelectionAlgorithmUsage]]
 * [[What you need to know about the differences between WHS Drive Extender and Greyhole|MigrateFromWHS]]
 
 ## How-Tos
@@ -15,7 +14,7 @@ Learn how to install & work with Greyhole.
 
 ### Install & Update
 * [[How to install & configure Greyhole|Installing]]
-* [[How to mount your Greyhole storage pool drives - Best Practice|MountsBestPractice]]
+* [[Suggested Storage Selection Algorithm Usage|SuggestedStorageSelectionAlgorithmUsage]]
 * [[How to re-use Greyhole storage pool drives on a different OS - Greyhole migration|ReuseStoragePool]]
 * [[How to re-use non-Greyhole data drives as Greyhole storage pool drives - NAS migration|ReuseDataDrives]]
 
