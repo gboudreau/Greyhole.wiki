@@ -1,3 +1,21 @@
+# How to add drives to your storage pool
+
+
+
+If the drive you want to add already contains data, and you want to merge that data with your storage pool, see [[How to re-use non-Greyhole data drives as Greyhole storage pool drives |ReuseDataDrives]].
+
+If the drive is empty, or contains data you don't want in your storage pool, here's how to add that drive to your storage pool.
+
+1. If it isn't already, partition and format the drive. Most likely, you'd want a single partition that use all the drive, and use your favorite file system for format that partition: ext4, XFS, ReiserFS, etc.
+
+1. Mount the partition using fstab. See [below](#wiki-best-practices-for-mounting-partitions) for recommendations about mounting drives. Let's assume the new drive partition is mounted at `/mnt/hdd5`.
+
+1. Create an empty folder, let's say `gh`, in the root of the partition: `mkdir /mnt/hdd5/gh`
+
+1. Add the path to the folder you just created in `/etc/greyhole.conf`: `storage_pool_drive = /mnt/hdd5/gh, min_free: 10gb`
+
+1. Restart the Greyhole daemon: `/etc/init.d/greyhole restart` or `restart greyhole`
+
 ## Best practices for mounting partitions
 
 When mounting partitions to use as a Greyhole storage pool directory, you should always do so using the label or UUID of the partition, and never using the /dev/xyz
