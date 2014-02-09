@@ -21,6 +21,7 @@ Learn how to install & work with Greyhole.
 * [[How to convert a drive to ZFS|ZFSDriveConversion]]
 
 ### Working with Greyhole
+* [[How to add a drive your storage pool|AddStoragePoolDrive]]
 * [[How to remove a drive your storage pool|RemoveStoragePoolDrive]]
 * [[How to include remote drives in your storage pool|RemoteStoragePoolDrives]]
 * [[How to use Greyhole shares from the local server (mount shares locally)|MountSharesLocally]]
