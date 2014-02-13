@@ -20,7 +20,7 @@ sudo update-rc.d mount_shares_locally defaults
 if [ -f /sbin/chkconfig ]; then sudo chkconfig --add mount_shares_locally; fi
 ```
 
-3. Edit `/etc/init.d/mount_shares_locally`, and replace _your_username_ with the user you'd like to mount the shares.
+3. Edit `/etc/init.d/mount_shares_locally`, and replace `your_username` with the user you'd like to mount the shares.
 
 4. Create a `/home/your_username/.smb_credentials` file, with the following content:
 
