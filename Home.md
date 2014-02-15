@@ -34,4 +34,5 @@ Support resources
 * [[Various help & support resources|GetHelp]]
 * [[Issues with UTF-8 / accentuated characters?|UTF8IntlSupport]]
 * [[Inaccessible Greyhole Shares?|Inaccessible-Greyhole-Shares]]
+* [[Issues with Active Directory?|ADIssues]]
 * [[Trying to recover data from a drive with I/O errors|Recover-Data-From-IO-Errors]]
