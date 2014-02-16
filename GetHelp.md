@@ -5,6 +5,11 @@
 * [Forum](http://getsatisfaction.com/greyhole) on GetSatisfaction
 * [Twitter](http://twitter.com/greyholeapp) (quick questions only!)
 
+## Video Tutorial
+
+How to install and configure Greyhole in 10 minutes, a video walkthrough:
+http://youtu.be/uZ5JhxULj8k
+
 ## Gather system information
 Run the following command to gather information about your Greyhole installation.
 This will output an URL that you'll need to give to the person trying to help you.
