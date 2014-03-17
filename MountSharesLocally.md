@@ -31,3 +31,13 @@ if [ -f /sbin/chkconfig ]; then sudo chkconfig --add mount_shares_locally; fi
 5. Try mounting the shares using: `sudo /etc/init.d/mount_shares_locally start`
 
 You will find the mounted shares in `/mnt/samba/*`
+
+# Troubleshooting
+
+1. Unable to mount or other error
+
+The service you installed is automatically going to run on system start up. Sometimes, however, problems can cause the mount to fail silently, with the mounted directories present where they are supposed to be, but it is not actually mounted any more, and you are unable to make any changes to them.
+
+This is mostly caused when the main shares are changed in samba. The service then tries to mount the shares as they were before they were changed, with bad results.
+
+The solution is simply to make sure that the service is **stopped** (`sudo service mount_shares_locally stop`) or similar, and then to delete the /mnt/samba directory and all it's contents (`sudo rmdir /mnt/samba/*`). When the service is restarted, everything will be mount normally without any issues.
