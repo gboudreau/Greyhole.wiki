@@ -27,6 +27,7 @@ Learn how to install & work with Greyhole.
 * [[How to move your Greyhole Landing Zones|MovingLandingZone]]
 * [[How to remove a share from the Greyhole pool|RemoveShareFromPool]]
 * [[How to visualize used disk space|How-to-visualize-used-disk-space-in-your-storage-pool]]
+* [[Send push notifications to your phone detailing Greyhole stats|https://gist.github.com/Sperryfreak01/9800222]]
 
 ## Get help or resolve a problem
 Support resources
