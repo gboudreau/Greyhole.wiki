@@ -14,12 +14,6 @@ http://youtu.be/uZ5JhxULj8k
 Run the following command to gather information about your Greyhole installation.
 This will output an URL that you'll need to give to the person trying to help you.
 
-If you have root access, become root, and run the following command:
-```
-curl -s http://www.greyhole.net/support/system_info.sh | sh
-```
-
-If you don't have root access, use sudo, like this:
 ```
 curl -s http://www.greyhole.net/support/system_info.sh | sudo sh
 ```
