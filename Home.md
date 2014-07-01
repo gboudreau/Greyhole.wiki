@@ -19,6 +19,7 @@ Learn how to install & work with Greyhole.
 * [[How to re-use non-Greyhole data drives as Greyhole storage pool drives - NAS migration|ReuseDataDrives]]
 
 ### Working with Greyhole
+* [[What you shouldn't put in Greyhole shares|WhatNotToPutInGreyholeShares]]
 * [[How to add a drive your storage pool|AddStoragePoolDrive]]
 * [[How to remove a drive your storage pool|RemoveStoragePoolDrive]]
 * [[How to include remote drives in your storage pool|RemoteStoragePoolDrives]]
