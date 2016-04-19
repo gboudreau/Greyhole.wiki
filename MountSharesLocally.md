@@ -6,9 +6,7 @@ Mounting your Samba shares locally is useful when you are using Greyhole, and wa
 
 1. Install the following init script in /etc/init.d/mount_shares_locally:  
     Ubuntu/Debian:  
-        ```
-        sudo curl -Lo /etc/init.d/mount_shares_locally https://gist.github.com/gboudreau/1099419/raw
-        ```  
+        `sudo curl -Lo /etc/init.d/mount_shares_locally https://gist.github.com/gboudreau/1099419/raw`  
     or Fedora/CentOS:  
         `sudo curl -Lo /etc/init.d/mount_shares_locally https://gist.github.com/gboudreau/1876068/raw`  
 
