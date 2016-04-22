@@ -16,6 +16,8 @@ If the drive is empty, or contains data you don't want in your storage pool, her
 
 1. Restart the Greyhole daemon: `/etc/init.d/greyhole restart` or `restart greyhole`
 
+1. If you expect old files to be copied into that new storage pool drive, run `greyhole --fsck`. For example, if you have set `num_copies[...] = max` for some shares, `fsck` will create the needed file copies on the new drive.
+
 ## Best practices for mounting partitions
 
 When mounting partitions to use as a Greyhole storage pool directory, you should always do so using the label or UUID of the partition, and never using the /dev/xyz
