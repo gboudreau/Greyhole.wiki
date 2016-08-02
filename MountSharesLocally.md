@@ -16,7 +16,7 @@ Mounting your Samba shares locally is useful when you are using Greyhole, and wa
     sudo update-rc.d mount_shares_locally defaults
     if [ -f /sbin/chkconfig ]; then sudo chkconfig --add mount_shares_locally; fi
     ```
-    Note: If `update-rc.d` complains about the `samba` dependency not existing, edit `/etc/init.d/mount_shares_locally` and change `samba` to `smb` in the lines that start with `Required-Start` and `Required-Stop`.
+    Note: If `update-rc.d` complains about the `samba` dependency not existing, edit `/etc/init.d/mount_shares_locally` and change `samba` to `smbd` (or `smb`) in the lines that start with `Required-Start` and `Required-Stop`.
 
 3. Edit `/etc/init.d/mount_shares_locally`, and replace `your_username` with the user you'd like to mount the shares.
 
