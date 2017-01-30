@@ -1,7 +1,6 @@
 ## Support channels
 
 * [IRC (live chat) logs](http://www.greyhole.net/irc/) that you can search to read about other users who might have had the same issue you're having
-* [Live Chat](http://www.greyhole.net/chat/) #greyhole on FreeNode
 * [Support & Forum](https://greyhole.freshdesk.com) on FreshDesk
 * [Twitter](https://twitter.com/greyholeapp)
 * [Facebook](https://www.facebook.com/greyholeapp)
