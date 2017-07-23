@@ -13,9 +13,9 @@ Mounting your Samba shares locally is useful when you are using Greyhole, and wa
 2. Make the init script executable, and install it:
     ```
     sudo chmod +x /etc/init.d/mount_shares_locally
-    # If your system uses update-rc.d (Ubuntu, Debian, ...)
+    # If your system uses update-rc.d (Ubuntu, Debian), execute this:
     sudo update-rc.d mount_shares_locally defaults
-    # If your system uses chkconfig instead (Fedora, CentOS, ...)
+    # If your system uses chkconfig instead (Fedora, CentOS), execute this:
     sudo chkconfig --add mount_shares_locally
     ```
     Note: If `update-rc.d` complains about the `samba` dependency not existing, edit `/etc/init.d/mount_shares_locally` and change `samba` to `smbd` (or `smb`) in the lines that start with `Required-Start` and `Required-Stop`.
