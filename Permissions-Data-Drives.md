@@ -35,5 +35,4 @@ If fact, you most-probably want all your storage pool drives folder to have the 
 $ chown -R gb:users /mnt/hdd*/gh # Change gb:users to your username & primary group
 $ find /mnt/hdd*/gh -type d -exec chmod 775 "{}" \; # Change 775 to your prefered permissions for folders
 $ find /mnt/hdd*/gh -type f -exec chmod 664 "{}" \; # Change 664 to your prefered permissions for files
-[...]
 ```
