@@ -30,6 +30,19 @@ Fix it like this:
 $ chown -R gb:users /mnt/hdd2/gh/Backups
 ```
 
+Another issue you might face is `Permission Denied` errors, if the root folder of your drive is not readable:
+
+```
+gb@fileserver3:/mnt $ ls -la /mnt/hdd4/
+drwx------  3 root root   15 Sep 13  2017 .
+...
+```
+
+Fix it by making the root folders of your data drivers readable by all:
+```
+chmod 755 /mnt/hdd*
+```
+
 If fact, you most-probably want all your storage pool drives folder to have the same ownership and permissions:
 ```
 $ chown -R gb:users /mnt/hdd* # Change gb:users to your username & primary group
