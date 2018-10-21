@@ -1,4 +1,4 @@
-Files disappearing from your shares a few seconds after being created?  
+Files disappearing or becoming unavailable from your shares a few seconds after being created?  
 Or you create files in your shares, and other users don't see them, even after you checked the permissions of the shared folders?  
 Your issue is most probably the permissions of your storage pool drives (folders).
 
