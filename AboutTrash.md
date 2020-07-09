@@ -11,8 +11,6 @@ Another option, detailed below, is to create a _Greyhole Trash_ share. If such a
 
 ## Details
 
-* This option was added in version 0.6.28.
-
 * The share can be named _Greyhole Trash_, _Greyhole Recycle Bin_, or _Greyhole Attic_ (case sensitive).
 
 * You'll need to enable Greyhole on that share, by adding the _dfree command_ and _vfs objects_ directives in the share section of your smb.conf.
