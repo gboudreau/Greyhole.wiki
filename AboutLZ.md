@@ -1,6 +1,6 @@
 # About the Landing Zone
 
-A share Landing Zone (LZ) is where new files are stored, temporarily, before the Greyhole daemon (server) moves them to one of more of your pooled drives.
+A share Landing Zone (LZ) is where new files are stored, temporarily, before the Greyhole daemon (server) moves them to one or more of your pooled drives.
 
 A Share Landing Zone is the path of that share, as defined in smb.conf (the Samba configuration file). (On Amahi, this is the Location field in the Setup > Shares page).
 
