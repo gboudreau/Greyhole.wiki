@@ -4,7 +4,7 @@ If you want to convert your drives to ZFS, here's how you can do it.
 
 The change from anything to ZFS is destructive, so you will need to:
 
-1. Remove the drive from the Greyhole pool: `greyhole --going /path/to/drive1`
+1. Remove the drive from the Greyhole pool: `greyhole --going=/path/to/drive1`
 
 2. Delete all partitions from drive1 (using cfdisk or gparted).
 
