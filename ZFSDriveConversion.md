@@ -19,5 +19,5 @@ The change from anything to ZFS is destructive, so you will need to:
 6. Re-add it to greyhole.conf: `mkdir /mnt/$LABEL/gh`
 Then add **/mnt/hdd1/gh** as a **storage_pool_drive** in `/etc/greyhole.conf`
 
-To use ZFS on my Ubuntu server, you would need to install this PPA: https://launchpad.net/~zfs-native/+archive/stable/
+To use ZFS on Ubuntu, you will need to install this PPA: https://launchpad.net/~zfs-native/+archive/stable/
 Then install the **ubuntu-zfs** and **mountall** packages.
