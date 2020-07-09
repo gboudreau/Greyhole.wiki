@@ -8,7 +8,7 @@ The Landing Zone should be chosen with care, but even so, it might sometimes be 
 
 ## Choosing a Landing Zone
 
-Each share can have it's LZ on a different disk. i.e. it's not a requirement that all shares LZ be located insite the same folder, or disk.
+Each share can have it's LZ on a different disk. i.e. it's not a requirement that all shares LZ be located inside the same folder, or disk.
 
 A good rule of thumb is to use your biggest drive(s) to host your different LZ. There is no restriction about having a drive included in the pool, and also using it as a LZ for your shares, except that you need to make sure not to put your LZ inside the directories included in the pool (in Amahi, this is the gh folder found in the root on each of your drives).
 
