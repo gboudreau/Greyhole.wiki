@@ -104,5 +104,5 @@ Videos       0       0       0
 Total        44    + 0     + 0     = 44
 ```
 * You may need to [[empty the Trash|AboutTrash]] (AKA Recycle Bin).
-* To prepare a hard disk for removal, use the `greyhole --going=<path>` command. This is the equivalent of the _Remove a Hard Drive Wizard_ of WHS.
+* To prepare a hard disk for removal, use the `greyhole --remove=<path>` command. This is the equivalent of the _Remove a Hard Drive Wizard_ of WHS.
 * All the above commands, and some more, can be listed by simply issuing the `greyhole` command.
