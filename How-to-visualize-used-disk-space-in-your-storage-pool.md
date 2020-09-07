@@ -1,3 +1,6 @@
+Greyhole 0.15 and later includes a full [admin web UI](https://github.com/gboudreau/Greyhole/wiki/Admin-Web-UI), which includes disk space visualization.  
+The information below is now deprecated, and only relevant for version 0.14 and earlier.
+
 ## Requirements
 If you are using PHP 5.3 or earlier: You will need Apache and PHP installed on your Greyhole server to use this script.<br>
 With PHP 5.4+, you need nothing.
