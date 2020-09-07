@@ -15,6 +15,8 @@ If you'd like to always run the web UI on boot, you can use a cron job (`sudo cr
 
 ![Greyhole Status](https://user-images.githubusercontent.com/370329/92415846-c7b90a00-f128-11ea-82fc-f60a6a85747c.png)
 
+![Balance Status](https://user-images.githubusercontent.com/370329/92418332-fc32c300-f134-11ea-95a6-788bc648356a.png)
+
 ![Monitoring your storage pool](https://user-images.githubusercontent.com/370329/92415263-229d3200-f126-11ea-86b7-41c17782b8de.png)
 
 ![Monitoring Samba Shares (`/etc/samba/smb.conf`)](https://user-images.githubusercontent.com/370329/92415289-38aaf280-f126-11ea-9dd9-5029cbda5b3a.png)
