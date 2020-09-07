@@ -1,7 +1,13 @@
-The details about installation can be found in the [INSTALL file](https://raw.github.com/gboudreau/Greyhole/master/INSTALL).
+## Step 1: Installation
+Using APT (Ubuntu, Debian) or Yum (CentOS, Fedora, RHEL)
 
-Once you have Greyhole installed (manually, or using a package), you'll want to configure Samba and your storage pool.
-The details about that are found in the [USAGE file](https://raw.github.com/gboudreau/Greyhole/master/USAGE).
-(Use [this version](https://raw.github.com/gboudreau/Greyhole/af5913ba764dbe2e1889af92c4630cfe4d265cfe/USAGE) of the USAGE file if you are installing 0.9.16 or lower.)
+    curl -Ls http://bit.ly/greyhole-package | sudo bash
 
-There is also a copy of this file in /usr/share/greyhole/USAGE, if you installed using a package.
+Or, install manually: Downloads are hosted on the [Github Releases page](https://github.com/gboudreau/Greyhole/releases).  
+Just download the latest `.tar.gz` file (using the green button).  
+Then follow the instructions from the [INSTALL](https://raw.github.com/gboudreau/Greyhole/master/INSTALL) file.
+
+## Step 2 : Configuration
+
+Follow the instructions from the [USAGE](https://raw.github.com/gboudreau/Greyhole/master/USAGE) file.  
+There is also a copy of this file in `/usr/share/greyhole/USAGE`, if you installed using a package.
