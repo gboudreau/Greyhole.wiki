@@ -4,7 +4,7 @@ Using APT (Ubuntu, Debian) or Yum (CentOS, Fedora, RHEL)
     curl -Ls http://bit.ly/greyhole-package | sudo bash
 
 Or, install manually: Downloads are hosted on the [Github Releases page](https://github.com/gboudreau/Greyhole/releases).  
-Just download the latest `.tar.gz` file (using the green button).  
+Just download the latest `.tar.gz` file.  
 Then follow the instructions from the [INSTALL](https://github.com/gboudreau/Greyhole/blob/master/INSTALL) file.
 
 ## Step 2 : Configuration
