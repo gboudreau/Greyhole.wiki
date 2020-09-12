@@ -3,8 +3,8 @@ Greyhole includes (since 0.15) a web UI that can be used to monitor and administ
 The web UI can be used by anyone during [initial setup](https://github.com/gboudreau/Greyhole/wiki/Initial-Setup-Web-Wizard), but requires a donation for continued use.  
 For licensing details, see the [web-app/LICENSE.md](https://github.com/gboudreau/Greyhole/blob/master/web-app/LICENSE.md) file.
 
-To access the web UI, run the PHP built-in server using: `sudo php -S 0.0.0.0:8012 /usr/share/greyhole/web-app/index.php`
-Then use your browser to access `http://server_hostname_or_ip:8012`
+To access the web UI, run the PHP built-in server using: `sudo php -S 0.0.0.0:8012 /usr/share/greyhole/web-app/index.php`  
+Then use your browser to access [http://server_hostname_or_ip:8012](http://server_hostname_or_ip:8012)
 
 Note that running as root (using `sudo`) is required if you want to use the web UI to modify `smb.conf` or `greyhole.conf` config options.
 If you just want to monitor/view, you do not need to execute the web server as root.
