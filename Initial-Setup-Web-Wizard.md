@@ -2,11 +2,9 @@ Greyhole includes (since 0.15) a web UI that can be used to monitor and administ
 
 The web UI can be used to setup Greyhole initially; this replaces the manual steps previously required and detailed in the [USAGE](https://github.com/gboudreau/Greyhole/blob/master/USAGE) file.
 
-To access the web UI, run the PHP built-in server using:
+To access the web UI, run the PHP built-in server using: `sudo php -S 0.0.0.0:8012 /usr/share/greyhole/web-app/index.php`
 
-    sudo php -S 0.0.0.0:8012 /usr/share/greyhole/web-app/index.php
-
-Then use your browser to access `http://server_hostname_or_ip:8012/install`
+Then use your browser to access [http://server_hostname_or_ip:8012/install](http://server_hostname_or_ip:8012/install)
 
 ## Screenshots
 
