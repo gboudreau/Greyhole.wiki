@@ -1,6 +1,6 @@
 Greyhole includes (since 0.15) a web UI that can be used to monitor and administer your Greyhole installation.
 
-The web UI can be used by anyone during initial setup, but requires a donation for continued use.  
+The web UI can be used by anyone during [initial setup](https://github.com/gboudreau/Greyhole/wiki/Initial-Setup-Web-Wizard), but requires a donation for continued use.  
 For licensing details, see the [web-app/LICENSE.md](https://github.com/gboudreau/Greyhole/blob/master/web-app/LICENSE.md) file.
 
 To access the web UI, run the PHP built-in server using: `sudo php -S 0.0.0.0:8012 /usr/share/greyhole/web-app/index.php`
