@@ -43,9 +43,9 @@ Those mounts are created by the gnome-automounter, which requires you to be logg
 
 ## Recommended mount options (for ext3/ext4)
 
-The following mount options are recommended: `noatime,nodiratime,data=writeback,nofail`
+The following mount options are recommended: `noatime,data=writeback,nofail`
 
-`noatime,nodiratime` disables the tracking of access times. This prevents the file-system from having to write a new access time each time you read a file!
+`noatime` disables the tracking of access times. This prevents the file-system from having to write a new access time each time you read a file!
 
 `data=writeback` means that metadata for files can be written lazily after the file is written. This will not cause file system corruption, but it may cause the most recent changes to be lost in the event of a crash (so you may jump back into the past a bit).
 
