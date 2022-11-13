@@ -1,6 +1,12 @@
-Files disappearing or becoming unavailable from your shares a few seconds after being created?  
-Or you create files in your shares, and other users don't see them, even after you checked the permissions of the shared folders?  
+Files disappearing or becoming unavailable from your shares a few seconds after being created (i.e. when the Greyhole daemon processes them)?  
+Or you create files in your shares, other users don't see them, even after you checked the permissions of the shared folders?  
 Your issue is most probably the permissions of your storage pool drives (folders).
+
+---
+
+Note: [There has been reports](https://github.com/gboudreau/Greyhole/issues/305#issuecomment-1312381468) that `wide links` and `follow symlinks` Samba config options might be needed at the `[share]` level, instead of in the `[global]` section. This might be a quick fix, if you have this problem, so maybe try this first.
+
+---
 
 Greyhole works by moving the files you add to your shares onto other drives or folders. Thus, once Greyhole move the file and leave behind a symlink in your shared folder, if your users don't have the permissions required to access the file that is now on another drive, they will be able to read the symlink, but not its target, and thus the file will be hidden by Samba.
 
