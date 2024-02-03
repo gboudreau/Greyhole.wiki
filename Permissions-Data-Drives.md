@@ -1,10 +1,11 @@
-Files disappearing or becoming unavailable from your shares a few seconds after being created (i.e. when the Greyhole daemon processes them)?  
-Or you create files in your shares, other users don't see them, even after you checked the permissions of the shared folders?  
+Files disappearing or becoming unavailable from your shares a few seconds after being created?
+
+Or you create files in your shares, and other users don't see them, even after you checked the permissions of the shared folders?  
 Your issue is most probably the permissions of your storage pool drives (folders).
 
 ---
 
-**First**: This behaviour could be caused by missing `wide links = yes` and `unix extensions = no` Samba config options in the `[global]` section of `/etc/samba/smb.conf`. This might be a quick fix, so maybe try this first.  
+**First**: This behaviour could be caused by missing `wide links = yes` and `unix extensions = no` Samba config options in the `[global]` section of `/etc/samba/smb.conf`. This might be a quick fix, so check this first.  
 See the [USAGE](https://github.com/gboudreau/Greyhole/blob/master/USAGE#L34-L38) file for details.
 
 If that is not the problem, continue below.
