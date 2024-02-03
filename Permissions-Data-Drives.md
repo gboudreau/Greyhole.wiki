@@ -4,7 +4,8 @@ Your issue is most probably the permissions of your storage pool drives (folders
 
 ---
 
-Note: [There has been reports](https://github.com/gboudreau/Greyhole/issues/305#issuecomment-1312381468) that `wide links` and `follow symlinks` Samba config options might be needed at the `[share]` level, instead of in the `[global]` section. This might be a quick fix, if you have this problem, so maybe try this first.
+**First**: This behaviour could be caused by missing `wide links` and `follow symlinks` Samba config options in the `[global]` section of `/etc/samba/smb.conf`. This might be a quick fix, so maybe try this first.  
+If that is not the problem, continue below.
 
 ---
 
